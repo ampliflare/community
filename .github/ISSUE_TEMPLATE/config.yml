@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💡 Feature request or idea
+    url: https://github.com/ampliflare/community/discussions/new?category=ideas
+    about: Suggest a feature or share an idea over in Discussions.
+  - name: 💬 Questions & general discussion
+    url: https://github.com/ampliflare/community/discussions
+    about: Ask a question or start a discussion with the community.
